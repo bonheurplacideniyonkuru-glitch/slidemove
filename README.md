@@ -10,3 +10,6 @@ Create a Firebase project, enable Email/Password Authentication and Firestore, a
 
 ## Deploy
 Import this GitHub repository into Vercel, set the four environment variables if using Firebase, and deploy. Alternatively run `npm run build` and `npm start` on a Node host. Test authentication, rules and real-time updates before public launch. No real bus locations or ETAs are supplied by this project.
+
+## SlideMove SEO and Google Search Console
+Set NEXT_PUBLIC_SITE_URL to the exact public HTTPS origin of the deployed site, without a trailing slash (for example https://slidemove.vercel.app only if that is your actual domain). Redeploy after changing it. This controls canonical URLs, sitemap.xml and robots.txt. The Google verification HTML file is served from public/ at the site root. In Google Search Console add a URL-prefix property matching the deployed origin, select HTML file verification and verify. Submit /sitemap.xml under Sitemaps. Inspect the homepage and important route URLs and request indexing. Verification and indexing are separate; indexing is not guaranteed. Use DNS verification instead for a Domain property. Test the production build and public URLs before submitting. Keep route information accurate; do not present demo data as live.
