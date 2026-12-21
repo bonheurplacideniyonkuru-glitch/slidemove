@@ -5,8 +5,8 @@ import { db, auth } from "../lib/firebase";
 import { doc, onSnapshot, setDoc, serverTimestamp } from "firebase/firestore";
 import { signInWithEmailAndPassword, signOut, onAuthStateChanged } from "firebase/auth";
 
-export default function Home() {
- const [route,setRoute]=useState(routes[0].id), [mode,setMode]=useState("passenger");
+export default function Home({initialRoute}) {
+ const [route,setRoute]=useState(initialRoute || routes[0].id), [mode,setMode]=useState("passenger");
  const [data,setData]=useState(null), [local,setLocal]=useState({});
  const [user,setUser]=useState(null), [msg,setMsg]=useState(""), [location,setLocation]=useState("");
  const [report,setReport]=useState(""), [email,setEmail]=useState(""), [password,setPassword]=useState("");
@@ -26,7 +26,7 @@ export default function Home() {
  async function login(e){e.preventDefault();try{const c=await signInWithEmailAndPassword(auth,email,password);if((await c.user.getIdTokenResult(true)).claims.admin!==true){await signOut(auth);throw Error("Nta burenganzira bwa Admin.");}setPassword("");setMsg("");}catch(e){setMsg(e.message)}}
  function update(e){e.preventDefault();save({status:seats===0?"Yuzuye":"Iri mu nzira",seats:Number(seats),eta:Number(eta),location:place.trim(),report:report.trim()});}
  function passenger(e){e.preventDefault(); if(db){setMsg("Raporo rusange ntiremezwa muri cloud; vugana na Admin.");return;}save({report:report.trim(),location:location.trim()||"Umugenzi"});setReport("");}
- return <main><header><div className="brand">🚌 Smart Transit <small>Kigali Hub</small></div><p>Amakuru y'ingendo zo muri Kigali</p><span className="pill">{db?"Firebase cloud":"Local demo · this device only"}</span></header>
+ return <main><header><div className="brand">🚌 SlideMove <small>Kigali Hub</small></div><p>Amakuru y'ingendo zo muri Kigali</p><span className="pill">{db?"Firebase cloud":"Local demo · this device only"}</span></header>
  <section className="tabs"><button className={mode==="passenger"?"active":""} onClick={()=>{setMode("passenger");setMsg("")}}>Umugenzi</button><button className={mode==="admin"?"active":""} onClick={()=>{setMode("admin");setMsg("")}}>Umushoferi / Admin</button></section>
  <section className="card"><h2>Hitamo icyerekezo</h2><label>Inzira<select value={route} onChange={e=>{setRoute(e.target.value);setMsg("")}}>{routes.map(r=><option key={r.id} value={r.id}>{r.name}</option>)}</select></label><label>Aho uri<input value={location} onChange={e=>setLocation(e.target.value)} placeholder="Urugero: Nyabugogo"/></label></section>
  <section className="card"><h2>{routes.find(r=>r.id===route)?.name}</h2>{current?<><span className="pill">{current.status||"Raporo"}</span><div className="stats"><div><strong>{current.eta??"—"}</strong><small>Iminota</small></div><div><strong>{current.seats??"—"}</strong><small>Imyanya</small></div></div><p>Aho igeze: {current.location||"—"}</p><p>Amakuru: {current.report||"—"}</p></>:<p>Nta makuru araboneka kuri iyi nzira.</p>}</section>
