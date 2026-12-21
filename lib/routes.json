@@ -1,0 +1,130 @@
+[
+  {
+    "id": "rem",
+    "name": "Nyabugogo → Remera"
+  },
+  {
+    "id": "kab",
+    "name": "Nyabugogo → Kabuga"
+  },
+  {
+    "id": "kic",
+    "name": "Nyabugogo → Kicukiro Centre"
+  },
+  {
+    "id": "dwn",
+    "name": "Nyabugogo → Downtown (Town)"
+  },
+  {
+    "id": "kan",
+    "name": "Nyabugogo → Kanombe"
+  },
+  {
+    "id": "gik",
+    "name": "Nyabugogo → Gikondo"
+  },
+  {
+    "id": "kim",
+    "name": "Nyabugogo → Kimironko"
+  },
+  {
+    "id": "nya",
+    "name": "Nyabugogo → Nyamirambo"
+  },
+  {
+    "id": "mas",
+    "name": "Nyabugogo → Masaka"
+  },
+  {
+    "id": "dwn_gik",
+    "name": "Downtown → Gikondo"
+  },
+  {
+    "id": "dwn_rem",
+    "name": "Downtown → Remera"
+  },
+  {
+    "id": "dwn_kim",
+    "name": "Downtown → Kimironko"
+  },
+  {
+    "id": "dwn_kic",
+    "name": "Downtown → Kicukiro Centre"
+  },
+  {
+    "id": "dwn_kan",
+    "name": "Downtown → Kanombe"
+  },
+  {
+    "id": "dwn_kab",
+    "name": "Downtown → Kabuga"
+  },
+  {
+    "id": "dwn_nya",
+    "name": "Downtown → Nyamirambo"
+  },
+  {
+    "id": "dwn_nyb",
+    "name": "Downtown → Nyabugogo"
+  },
+  {
+    "id": "rem_kim",
+    "name": "Remera → Kimironko"
+  },
+  {
+    "id": "rem_kab",
+    "name": "Remera → Kabuga"
+  },
+  {
+    "id": "rem_kan",
+    "name": "Remera → Kanombe"
+  },
+  {
+    "id": "rem_mas",
+    "name": "Remera → Masaka"
+  },
+  {
+    "id": "rem_kic",
+    "name": "Remera → Kicukiro Centre"
+  },
+  {
+    "id": "rem_gik",
+    "name": "Remera → Gikondo"
+  },
+  {
+    "id": "rem_dwn",
+    "name": "Remera → Downtown"
+  },
+  {
+    "id": "rem_nyb",
+    "name": "Remera → Nyabugogo"
+  },
+  {
+    "id": "kic_gik",
+    "name": "Kicukiro Centre → Gikondo"
+  },
+  {
+    "id": "kic_mas",
+    "name": "Kicukiro Centre → Masaka"
+  },
+  {
+    "id": "kic_kan",
+    "name": "Kicukiro Centre → Kanombe"
+  },
+  {
+    "id": "kim_dwn",
+    "name": "Kimironko → Downtown"
+  },
+  {
+    "id": "kim_nyb",
+    "name": "Kimironko → Nyabugogo"
+  },
+  {
+    "id": "gik_nyb",
+    "name": "Gikondo → Nyabugogo"
+  },
+  {
+    "id": "gik_dwn",
+    "name": "Gikondo → Downtown"
+  }
+]
